@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CodePen - A Pen by Uzaif</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Opening · Multi‑Brand Store · Saharanpur</title>
+    <!-- luxurious serif & clean sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            padding: 16px;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: 
+                radial-gradient(circle at 30% 40%, rgba(200, 170, 100, 0.03) 0%, transparent 30%),
+                repeating-linear-gradient(45deg, rgba(180, 150, 80, 0.02) 0px, rgba(180, 150, 80, 0.02) 2px, transparent 2px, transparent 6px);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .invitation-card {
+            position: relative;
+            z-index: 10;
+            max-width: 620px;
+            width: 100%;
+            background: #fcf7f0;
+            border-radius: 32px;
+            box-shadow: 
+                0 30px 60px -15px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(212, 175, 55, 0.3) inset,
+                0 0 0 2px rgba(255, 245, 215, 0.7) inset;
+            padding: 40px 32px 48px;
+            transition: all 0.2s ease;
+            backdrop-filter: blur(2px);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+        }
+
+        .gold-border {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #c5a059, #e4c580, #c5a059, transparent);
+            margin: 15px auto 20px;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4.2rem;
+            font-weight: 700;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            color: #2e2a24;
+            margin-bottom: 0px;
+            line-height: 1;
+            text-shadow: 2px 2px 0 rgba(180, 140, 60, 0.15);
+        }
+
+        .sub-head {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            font-size: 1.7rem;
+            letter-spacing: 4px;
+            color: #7a6b4b;
+            margin-top: -8px;
+            text-transform: uppercase;
+            word-spacing: 6px;
+        }
+
+        .brand-name {
+            font-size: 1.1rem;
+            font-weight: 400;
+            letter-spacing: 6px;
+            color: #b4975a;
+            background: linear-gradient(135deg, #b89e5b, #e5cf96);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .address {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #3d3a33;
+            background: rgba(220, 200, 160, 0.15);
+            padding: 24px 18px;
+            border-radius: 24px;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(197, 165, 100, 0.35);
+            box-shadow: 0 8px 18px -8px rgba(100, 70, 20, 0.2);
+            margin: 24px 0 18px;
+        }
+
+        .address i {
+            color: #b4975a;
+            width: 28px;
+            font-size: 1.2rem;
+        }
+
+        .address .strong {
+            font-weight: 600;
+            color: #2b4b3d;
+        }
+
+        .divider-diamond {
+            display: inline-block;
+            margin: 0 6px;
+            color: #b4975a;
+            font-size: 0.8rem;
+        }
+
+        .tomorrow-block {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.3rem;
+            font-weight: 600;
+            color: #554a33;
+            text-transform: uppercase;
+            background: linear-gradient(145deg, #efeadb, #fcf7f0);
+            padding: 10px 24px;
+            border-radius: 60px;
+            display: inline-block;
+            margin: 8px auto 18px;
+            border: 1px solid #d8cbb0;
+            box-shadow: 0 4px 12px rgba(150, 120, 70, 0.15);
+            letter-spacing: 2px;
+        }
+
+        .hashtag {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 1.2rem;
+            background: #2e2a24;
+            color: #f0e5d2;
+            padding: 12px 28px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #c5a059;
+            box-shadow: 0 12px 18px -10px #2a241a;
+            margin-top: 16px;
+            transition: 0.2s;
+        }
+
+        .hashtag i {
+            color: #e4c580;
+            font-size: 1.5rem;
+        }
+
+        .hashtag a {
+            color: #f0e5d2;
+            text-decoration: none;
+            font-weight: 400;
+            letter-spacing: 1.5px;
+        }
+
+        .hashtag a:hover {
+            color: #e4c580;
+        }
+
+        .location-mini {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 1.1rem;
+            color: #5d5340;
+            font-weight: 400;
+            margin: 24px 0 12px;
+        }
+
+        .location-mini i {
+            color: #b4975a;
+            margin-right: 6px;
+        }
+
+        .opening-badge {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            background: #dac29c;
+            color: #222016;
+            padding: 4px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            display: inline-block;
+            border: 1px solid #f1e6d3;
+            margin-bottom: 8px;
+        }
+
+        .product-highlight {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 28px;
+            margin: 20px 0 10px;
+            padding: 12px 20px;
+            background: rgba(197, 165, 100, 0.08);
+            border-radius: 60px;
+            border: 1px dashed #cbb78b;
+            flex-wrap: wrap;
+        }
+
+        .product-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #3f3a2e;
+            letter-spacing: 0.5px;
+        }
+
+        .product-item i {
+            font-size: 2rem;
+            color: #b4975a;
+            filter: drop-shadow(2px 4px 4px rgba(0,0,0,0.1));
+        }
+
+        .product-item span {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .ribbon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 10px 0 10px;
+        }
+        .ribbon i {
+            color: #b99d5b;
+            opacity: 0.7;
+            font-size: 1.1rem;
+        }
+        .ribbon-line {
+            height: 1px;
+            width: 50px;
+            background: linear-gradient(90deg, transparent, #b99d5b, transparent);
+        }
+
+        footer {
+            font-size: 0.8rem;
+            letter-spacing: 1.5px;
+            color: #857b68;
+            margin-top: 32px;
+            border-top: 1px dashed #cbb78b;
+            padding-top: 20px;
+        }
+
+        .flake {
+            position: absolute;
+            color: rgba(212, 175, 55, 0.2);
+            font-size: 1.8rem;
+            user-select: none;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        @media (max-width: 450px) {
+            h1 { font-size: 3.2rem; letter-spacing: 4px; }
+            .sub-head { font-size: 1.4rem; }
+            .invitation-card { padding: 28px 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="flake" style="top: 12%; left: 5%; transform: rotate(15deg);">✦</div>
+    <div class="flake" style="bottom: 8%; right: 3%; font-size: 2.5rem; opacity: 0.15;">✧</div>
+    <div class="flake" style="top: 22%; right: 8%; opacity: 0.1; font-size: 3rem;">✦</div>
+    <div class="flake" style="bottom: 18%; left: 8%; opacity: 0.1;">✧</div>
+
+    <main class="invitation-card">
+        <div style="text-align: center; margin-bottom: 10px;">
+            <span style="font-size: 2rem; letter-spacing: 12px; color: #b4975a; opacity: 0.7;">✦ ✦ ✦</span>
+        </div>
+
+        <div class="brand-name">MULTI-BRAND STORE</div>
+        <h1>GRAND<br>OPENING</h1>
+        <div class="gold-border"></div>
+        <div class="sub-head">SAHARANPUR</div>
+
+        <div class="address">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 18px;">
+                <i class="fas fa-map-pin" style="color: #b4975a;"></i>
+                <span class="strong" style="font-size: 1.2rem;">PURANI CHUNGI</span>
+                <i class="fas fa-map-pin" style="color: #b4975a;"></i>
+            </div>
+            <div style="text-align: center; font-weight: 400;">
+                <span>main chouk near <strong class="strong">Maharaj Singh College</strong></span>
+            </div>
+            <div style="text-align: center; margin-top: 8px; font-size: 1.3rem; letter-spacing: 1px;">
+                <i class="fas fa-location-dot" style="font-size: 1rem;"></i> <span class="strong">Saharanpur</span> <span class="divider-diamond">◆</span> <span class="strong">UTTAR PRADESH</span>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <div class="opening-badge"><i class="far fa-clock" style="margin-right: 8px;"></i> OPENS 12:00 P.M. </div>
+            <div class="tomorrow-block">
+                <span style="font-weight: 300; opacity: 0.9;">✨</span> TOMORROW <span style="font-weight: 300; opacity: 0.9;">✨</span>
+            </div>
+            <div style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: #b4975a; letter-spacing: 2px; margin-top: 4px;">HASHTAG_HUB1</div>
+        </div>
+
+        <div class="product-highlight">
+            <div class="product-item">
+                <i class="fas fa-shoe-prints"></i>
+                <span>shoes</span>
+            </div>
+            <div class="product-item">
+                <i class="fas fa-tshirt"></i>
+                <span>t‑shirts</span>
+            </div>
+            <div class="product-item">
+                <i class="fas fa-shopping-bag"></i>
+                <span>& more</span>
+            </div>
+        </div>
+
+        <div class="ribbon">
+            <i class="fas fa-star"></i>
+            <span class="ribbon-line"></span>
+            <span style="font-family: 'Montserrat', sans-serif; font-weight: 300; letter-spacing: 2px; color: #776b50;">FOLLOW US</span>
+            <span class="ribbon-line"></span>
+            <i class="fas fa-star"></i>
+        </div>
+
+        <!-- INSTAGRAM LINK UPDATED with your exact URL -->
+        <div style="text-align: center; margin: 4px 0 12px;">
+            <a href="https://www.instagram.com/hashtag_hub1?igsh=Nzlib2QwNHNtdHhm" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: inline-block;">
+                <div class="hashtag">
+                    <i class="fab fa-instagram"></i>
+                    <span>@ <span style="font-weight: 600;">hashtag_hub1</span></span>
+                </div>
+            </a>
+        </div>
+
+        <div class="location-mini">
+            <span><i class="fas fa-store"></i> multi-brand luxury</span>
+            <span><i class="fas fa-clock"></i> from 12:00 p.m.</span>
+        </div>
+
+        <div style="font-family: 'Montserrat', sans-serif; font-size: 0.95rem; text-align: center; color: #665e4c; background: #f3ede2; padding: 12px 8px; border-radius: 60px; width: 90%; margin: 16px auto 8px; border: 1px solid #ddd0b9;">
+            <i class="fas fa-circle" style="color: #b4975a; font-size: 0.4rem; vertical-align: middle;"></i> Purani chungi main chouk near Maharaj Singh College · Saharanpur UP <i class="fas fa-circle" style="color: #b4975a; font-size: 0.4rem; vertical-align: middle;"></i>
+        </div>
+
+        <footer>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 6px;">
+                <span style="font-weight: 400;">tomorrow 12:00 p.m.</span> 
+                <span style="background: #2e2a24; color: #dac29c; padding: 2px 12px; border-radius: 40px; font-size: 0.9rem;">HASHTAG_HUB1</span>
+            </div>
+            <div style="margin-top: 12px; font-size: 1rem; display: flex; align-items: center; justify-content: center; gap: 14px;">
+                <i class="fab fa-instagram" style="color: #b4975a;"></i>
+                <span style="font-weight: 400;">IG: hashtag_hub1</span>
+            </div>
+            <div style="font-size: 0.7rem; margin-top: 16px; opacity: 0.7;">✦ shoes · t‑shirts · exclusive collections ✦</div>
+        </footer>
+    </main>
+</body>
+</html>
+    
+  </body>
+  
+</html>
